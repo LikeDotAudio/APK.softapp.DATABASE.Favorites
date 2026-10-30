@@ -12,4 +12,4 @@ Is `DATABASE.Favorites` deployed? Written by `.apk.scripts/smoke.py` from the mo
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THIN/Softapps/DATABASE/DATABASE.Favorites`
 
-<!-- smoke:sig b7d734aaef3e since 2026-10-30 12:51 EDT -->
+<!-- smoke:sig d83f65bfc4ab since 2026-10-30 12:51 EDT -->
