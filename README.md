@@ -9,7 +9,7 @@ Until 2026-10-30 this folder carried its own `display.json`, a copy of the OS di
 
 ## Change it
 
-Edit `PODS/POD.THIN/OS/Scanalyzer Favorites/display.json` — the one source — then regenerate the Launch Pad snapshot (`python3 PODS/POD.THIN/WEB.Frontend-Assets/.apk.scripts/build_os_manifests.py`). Moving this folder means changing that display's `launcher`.
+Edit `PODS/POD.THIN/OS/Scanalyzer Favorites/display.json` — the one source — then regenerate the Launch Pad snapshot (`python3 PODS/POD.THIN/WEB.OsApi/SRC/build_os_manifests.py`). Moving this folder means changing that display's `launcher`.
 
 **Remote repository**: `https://github.com/LikeDotAudio/APK.softapp.DATABASE.Favorites.git` — a submodule of the monorepo.
 
