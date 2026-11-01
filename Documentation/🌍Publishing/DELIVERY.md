@@ -11,3 +11,6 @@ Nothing is built here. The tile reaches people in two ways, both from the OS dis
 ## Delivered from the 2026-10-30 audit
 
 - **Meets the standard; nothing to deliver** — the audit scored 3 in every category (single OS-owned manifest, commit `dde5f69`). The launcher tile stays generated from `PODS/POD.THIN/OS/Scanalyzer Favorites/display.json`.
+
+## Releases
+- **Released `2.0.0`, tag `v2.0.0`** (2026-11-01, ROAD-3452, the owner's V2) — no SDK pin; every manifest says 2.0.0; GitHub release `v2.0.0`.
