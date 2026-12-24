@@ -8,5 +8,6 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — DATABASE.Favorites |
+| [INTERFACES.md](INTERFACES.md) | APK.softapp.DATABASE.Favorites — interfaces and deployment |
 | [SMOKE.md](SMOKE.md) | Smoke test — DATABASE.Favorites |
 <!-- /wiki:index -->
