@@ -7,7 +7,7 @@ This folder puts the **Favorites** tile on the Launch Pad. The tile opens the Fa
 ## Before you start
 
 - You need the APK.audio operating system.
-- The Scanalyzer front end must be built.
+- You must build the Scanalyzer front end.
 
 ## Install and start
 
