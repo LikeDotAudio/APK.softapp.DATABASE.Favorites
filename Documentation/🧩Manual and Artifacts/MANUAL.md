@@ -11,7 +11,7 @@ This folder puts the **Favorites** tile on the Launch Pad. The tile opens the Fa
 
 ## Install and start
 
-1. There is nothing to install in this folder.
+1. Do not install anything in this folder.
 2. Open the Launch Pad.
 3. Open the tile **Favorites** in the DATABASE folder.
 
